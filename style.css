@@ -1,0 +1,99 @@
+body{
+    margin:0;
+    padding:40px;
+    background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);
+    font-family:'Segoe UI',sans-serif;
+}
+
+header{
+    text-align:center;
+    padding:35px;
+    margin-bottom:40px;
+    background:#dfc0c01f;
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(240, 27, 27, 0.25);
+    
+}
+
+header p{
+     color:#f1f1f1;
+    font-size:22px;
+    color: #ffd369;
+    
+}
+ 
+h1{
+    font-size:58px;
+    color:white;
+    margin-bottom:10px;
+    letter-spacing:2px;
+    text-shadow:3px 3px 8px rgba(0,0,0,0.4);
+}
+ 
+.cookie-image{
+    width:900px;
+    height:500px;
+    object-fit:cover;
+    display:block;
+    margin:auto;
+    border-radius:30px;
+    border:6px solid #ffd369;
+    box-shadow:0 20px 50px rgba(0,0,0,0.5);
+}
+
+.recipe-details{
+    width:1000px;
+    margin:40px auto;
+    background:rgba(255,255,255,0.95);
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+}
+
+h2{
+    color:#0f3460;
+    font-size:35px;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.ingredients{
+    list-style-type:circle;
+    list-style-position:outside;
+    font-family:'Trebuchet MS',sans-serif;
+    background:#fff8e7;
+    padding:25px 50px;
+    border-radius:20px;
+}
+
+.ingredients li{
+    font-size:24px;
+    line-height:2;
+    color:#444;
+}
+
+.steps{
+    width:500px;
+    margin-left:auto;
+    list-style-position:outside;
+    text-align:right;
+}
+
+.steps li{
+    padding:15px;
+    margin-bottom:12px;
+    border-radius:12px;
+    background:url("https://cdn-icons-png.flaticon.com/512/1046/1046784.png") no-repeat left center;
+    background-size:22px;
+    padding-left:40px;
+    font-size:18px;
+}
+
+.steps li:nth-child(odd){
+    background-color:#ffe9b1;
+}
+
+.steps li:nth-child(even){
+    background-color:#fff6d5;
+}
